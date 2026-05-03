@@ -21,7 +21,7 @@
   "author": "Brent Jackson",
   "license": "MIT",
   "devDependencies": {
-    "ava": "^0.19.1",
+    "ava": "^8.0.0",
     "babel-cli": "^6.24.1",
     "babel-core": "^6.24.1",
     "babel-loader": "^7.0.0",
@@ -36,8 +36,8 @@
     "react": "^15.5.4",
     "react-dom": "^15.5.4",
     "react-live": "^1.5.3",
-    "webpack": "^2.6.1",
-    "webpack-dev-server": "^2.4.5"
+    "webpack": "^5.106.2",
+    "webpack-dev-server": "^5.2.1"
   },
   "dependencies": {
     "classnames": "^2.2.5",
